@@ -1,0 +1,7 @@
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+D:\MS.NET_LAB\C#_demos\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

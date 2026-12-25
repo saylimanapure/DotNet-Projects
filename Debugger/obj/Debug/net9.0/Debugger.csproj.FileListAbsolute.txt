@@ -1,0 +1,14 @@
+D:\MS.NET_LAB\C#_demos\Debugger\bin\Debug\net9.0\Debugger.exe
+D:\MS.NET_LAB\C#_demos\Debugger\bin\Debug\net9.0\Debugger.deps.json
+D:\MS.NET_LAB\C#_demos\Debugger\bin\Debug\net9.0\Debugger.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\Debugger\bin\Debug\net9.0\Debugger.dll
+D:\MS.NET_LAB\C#_demos\Debugger\bin\Debug\net9.0\Debugger.pdb
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.dll
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\refint\Debugger.dll
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.pdb
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\Debugger.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\Debugger\obj\Debug\net9.0\ref\Debugger.dll

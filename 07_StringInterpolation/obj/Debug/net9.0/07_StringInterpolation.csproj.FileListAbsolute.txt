@@ -1,0 +1,14 @@
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\bin\Debug\net9.0\07_StringInterpolation.exe
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\bin\Debug\net9.0\07_StringInterpolation.deps.json
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\bin\Debug\net9.0\07_StringInterpolation.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\bin\Debug\net9.0\07_StringInterpolation.dll
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\bin\Debug\net9.0\07_StringInterpolation.pdb
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.dll
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\refint\07_StringInterpolation.dll
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.pdb
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\07_StringInterpolation.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\07_StringInterpolation\obj\Debug\net9.0\ref\07_StringInterpolation.dll

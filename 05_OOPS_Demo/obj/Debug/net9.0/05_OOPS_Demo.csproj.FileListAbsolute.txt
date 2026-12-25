@@ -1,0 +1,14 @@
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\bin\Debug\net9.0\05_OOPS_Demo.exe
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\bin\Debug\net9.0\05_OOPS_Demo.deps.json
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\bin\Debug\net9.0\05_OOPS_Demo.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\bin\Debug\net9.0\05_OOPS_Demo.dll
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\bin\Debug\net9.0\05_OOPS_Demo.pdb
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.dll
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\refint\05_OOPS_Demo.dll
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.pdb
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\05_OOPS_Demo.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\05_OOPS_Demo\obj\Debug\net9.0\ref\05_OOPS_Demo.dll

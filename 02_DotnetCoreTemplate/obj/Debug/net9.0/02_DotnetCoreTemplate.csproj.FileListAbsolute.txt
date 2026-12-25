@@ -1,0 +1,14 @@
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\bin\Debug\net9.0\02_DotnetCoreTemplate.exe
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\bin\Debug\net9.0\02_DotnetCoreTemplate.deps.json
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\bin\Debug\net9.0\02_DotnetCoreTemplate.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\bin\Debug\net9.0\02_DotnetCoreTemplate.dll
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\bin\Debug\net9.0\02_DotnetCoreTemplate.pdb
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.dll
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\refint\02_DotnetCoreTemplate.dll
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.pdb
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\02_DotnetCoreTemplate.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\02_DotnetCoreTemplate\obj\Debug\net9.0\ref\02_DotnetCoreTemplate.dll
