@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("08_OOPS_Logger")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f839f03c2f9c3cdce4858e4f80262d836a8f8af5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b154c9c9aaa40c830e924c3b39451a9d11ab4d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("08_OOPS_Logger")]
 [assembly: System.Reflection.AssemblyTitleAttribute("08_OOPS_Logger")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

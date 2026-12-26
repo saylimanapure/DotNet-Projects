@@ -12,7 +12,7 @@
                 int dbch = Convert.ToInt32(Console.ReadLine());
 
                 DatabaseFactory factory = new DatabaseFactory();
-                IDatabase sobj = factory.GetSomeDatabase(dbch);
+                Database sobj = factory.GetSomeDatabase(dbch);
 
                 Console.WriteLine("Enter choice of DBOperation: 1. Insert 2.Update 3.Delete ");
                 int opch = Convert.ToInt32(Console.ReadLine());
@@ -45,19 +45,49 @@
         }
     }
 
-    public interface IDatabase
+    public abstract class Database
     {
-        void Insert();
-        void Update();
-        void Delete();
+        //void Insert();
+        //void Update();
+        //void Delete();
+
+        protected abstract void DoInsert();
+        protected abstract void DoUpdate();
+        protected abstract void DoDelete();
+        protected abstract string GetDatabaseName();
+
+        public Logger _logger = null;
+        public Database()
+        {
+            _logger = Logger.GetLogger();
+        }
+
+        // Wrapper Methods
+        public void Insert()
+        {
+            DoInsert();
+            _logger.Log($"Insert ops done with {GetDatabaseName()}");
+        }
+        public void Update()
+        {
+            DoUpdate();
+            _logger.Log($"Update ops done with {GetDatabaseName()}");
+        }
+        public void Delete()
+        {
+            DoDelete();
+            _logger.Log($"Delete ops done with {GetDatabaseName()}");
+        }
+
     }
+
 
     //Factory Design Pattern : Objects Producing Pattern
     public class DatabaseFactory
     {
-        public IDatabase GetSomeDatabase(int op)
+        public Database GetSomeDatabase(int op)
         {
-            IDatabase obj = null;
+            Database obj = null;
             switch (op)
             {
                 case 1:
@@ -78,80 +108,94 @@
     }
 
     //Single Responsibility Principle
-    public class MysqlServer : IDatabase
+    public class MysqlServer : Database
     {
 
-        private Logger _logger = null;
-        public MysqlServer()
+        //private Logger _logger = null;
+        //public MysqlServer()
+        //{
+        //    _logger = Logger.GetLogger();
+        //}
+
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "Mysql Server.";
         }
 
-
-        public void Insert()
+        protected override void DoInsert()
         {
-            Console.WriteLine("Insert done in Mysql");
-            _logger.Log("Insert Oper done with Mysql Server from log");
+            Console.WriteLine("Insert done in MySql db");
         }
-        public void Update()
+
+        protected override void DoUpdate()
         {
             Console.WriteLine("Update In Mysql");
-            _logger.Log("Update Oper done with Mysql Server from log");
+            //_logger.Log("Update Oper done with Mysql Server from log");
         }
-        public void Delete()
+        protected override void DoDelete()
         {
             Console.WriteLine("Delete In Mysql");
-            _logger.Log("Delete Oper done with Mysql Server from log");
+            //_logger.Log("Delete Oper done with Mysql Server from log");
         }
 
     }
-    public class Oracle : IDatabase
+    public class Oracle : Database
     {
 
-        private Logger _logger = null;
-        public Oracle()
+        //private Logger _logger = null;
+        //public Oracle()
+        //{
+        //    _logger = Logger.GetLogger();
+        //}
+
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "Oracle";
         }
-        public void Insert()
+
+        protected override void DoInsert()
         {
             Console.WriteLine("Insert done in Mysql");
-            _logger.Log("Insert Oper done with Oracle from log");
+            //_logger.Log("Insert Oper done with Oracle from log");
         }
-        public void Update()
+        protected override void DoUpdate()
         {
             Console.WriteLine("Update In Mysql");
-            _logger.Log("Update Oper done with Oracle from log");
+            //_logger.Log("Update Oper done with Oracle from log");
         }
-        public void Delete()
+        protected override void DoDelete()
         {
             Console.WriteLine("Delete In Mysql");
-            _logger.Log("Delete Oper done with Oracle from log");
+            //_logger.Log("Delete Oper done with Oracle from log");
         }
 
     }
 
-    public class MSSql : IDatabase
+    public class MSSql : Database
     {
-        private Logger _logger = null;
-        public MSSql()
+        //private Logger _logger = null;
+        //public MSSql()
+        //{
+        //    _logger = Logger.GetLogger();
+        //}
+        protected override string GetDatabaseName()
         {
-            _logger = Logger.GetLogger();
+            return "MSSql";
         }
-        public void Insert()
+        protected override void DoInsert()
         {
             Console.WriteLine("Insert done in MSSql");
-            _logger.Log("Insert Oper done with MSSql from log");
+            //_logger.Log("Insert Oper done with MSSql from log");
         }
-        public void Update()
+        protected override void DoUpdate()
         {
             Console.WriteLine("Update In MSSql");
-            _logger.Log("Update Oper done with MSSql from log");
+            //_logger.Log("Update Oper done with MSSql from log");
         }
-        public void Delete()
+        protected override void DoDelete()
         {
             Console.WriteLine("Delete In MSSql");
-            _logger.Log("Delete Oper done with Oracle from log");
+            //_logger.Log("Delete Oper done with Oracle from log");
         }
 
     }
