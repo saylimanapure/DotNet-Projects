@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\bin\Debug\net9.0\08_OOPS_Logger.exe
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\bin\Debug\net9.0\08_OOPS_Logger.deps.json
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\bin\Debug\net9.0\08_OOPS_Logger.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\bin\Debug\net9.0\08_OOPS_Logger.dll
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\bin\Debug\net9.0\08_OOPS_Logger.pdb
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.sourcelink.json
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.dll
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\refint\08_OOPS_Logger.dll
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.pdb
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\08_OOPS_Logger.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\08_OOPS_Logger\obj\Debug\net9.0\ref\08_OOPS_Logger.dll

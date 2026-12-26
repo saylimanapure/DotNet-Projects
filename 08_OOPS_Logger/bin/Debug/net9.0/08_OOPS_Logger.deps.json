@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "08_OOPS_Logger/1.0.0": {
+        "runtime": {
+          "08_OOPS_Logger.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "08_OOPS_Logger/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
