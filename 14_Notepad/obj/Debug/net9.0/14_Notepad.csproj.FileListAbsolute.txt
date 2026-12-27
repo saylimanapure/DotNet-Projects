@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\14_Notepad\bin\Debug\net9.0\14_Notepad.exe
+D:\MS.NET_LAB\C#_demos\14_Notepad\bin\Debug\net9.0\14_Notepad.deps.json
+D:\MS.NET_LAB\C#_demos\14_Notepad\bin\Debug\net9.0\14_Notepad.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\14_Notepad\bin\Debug\net9.0\14_Notepad.dll
+D:\MS.NET_LAB\C#_demos\14_Notepad\bin\Debug\net9.0\14_Notepad.pdb
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.sourcelink.json
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.dll
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\refint\14_Notepad.dll
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.pdb
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\14_Notepad.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\14_Notepad\obj\Debug\net9.0\ref\14_Notepad.dll
