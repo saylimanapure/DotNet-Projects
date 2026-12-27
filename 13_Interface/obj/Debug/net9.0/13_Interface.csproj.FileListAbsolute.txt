@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\13_Interface\bin\Debug\net9.0\13_Interface.exe
+D:\MS.NET_LAB\C#_demos\13_Interface\bin\Debug\net9.0\13_Interface.deps.json
+D:\MS.NET_LAB\C#_demos\13_Interface\bin\Debug\net9.0\13_Interface.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\13_Interface\bin\Debug\net9.0\13_Interface.dll
+D:\MS.NET_LAB\C#_demos\13_Interface\bin\Debug\net9.0\13_Interface.pdb
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.sourcelink.json
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.dll
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\refint\13_Interface.dll
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.pdb
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\13_Interface.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\13_Interface\obj\Debug\net9.0\ref\13_Interface.dll
