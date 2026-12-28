@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\bin\Debug\net9.0\16_MulticastDel.exe
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\bin\Debug\net9.0\16_MulticastDel.deps.json
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\bin\Debug\net9.0\16_MulticastDel.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\bin\Debug\net9.0\16_MulticastDel.dll
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\bin\Debug\net9.0\16_MulticastDel.pdb
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.sourcelink.json
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.dll
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\refint\16_MulticastDel.dll
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.pdb
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\16_MulticastDel.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\16_MulticastDel\obj\Debug\net9.0\ref\16_MulticastDel.dll

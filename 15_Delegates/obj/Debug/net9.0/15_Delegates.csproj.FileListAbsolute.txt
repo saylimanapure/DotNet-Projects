@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.sourcelink.json
+D:\MS.NET_LAB\C#_demos\15_Delegates\bin\Debug\net9.0\15_Delegates.exe
+D:\MS.NET_LAB\C#_demos\15_Delegates\bin\Debug\net9.0\15_Delegates.deps.json
+D:\MS.NET_LAB\C#_demos\15_Delegates\bin\Debug\net9.0\15_Delegates.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\15_Delegates\bin\Debug\net9.0\15_Delegates.dll
+D:\MS.NET_LAB\C#_demos\15_Delegates\bin\Debug\net9.0\15_Delegates.pdb
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.dll
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\refint\15_Delegates.dll
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.pdb
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\15_Delegates.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\15_Delegates\obj\Debug\net9.0\ref\15_Delegates.dll
