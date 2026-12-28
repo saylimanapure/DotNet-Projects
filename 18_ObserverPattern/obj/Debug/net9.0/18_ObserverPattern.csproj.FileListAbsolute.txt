@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\bin\Debug\net9.0\18_ObserverPattern.exe
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\bin\Debug\net9.0\18_ObserverPattern.deps.json
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\bin\Debug\net9.0\18_ObserverPattern.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\bin\Debug\net9.0\18_ObserverPattern.dll
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\bin\Debug\net9.0\18_ObserverPattern.pdb
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.sourcelink.json
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.dll
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\refint\18_ObserverPattern.dll
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.pdb
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\18_ObserverPattern.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\18_ObserverPattern\obj\Debug\net9.0\ref\18_ObserverPattern.dll
