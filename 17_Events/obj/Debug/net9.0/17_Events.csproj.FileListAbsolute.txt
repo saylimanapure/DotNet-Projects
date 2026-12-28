@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\17_Events\bin\Debug\net9.0\17_Events.exe
+D:\MS.NET_LAB\C#_demos\17_Events\bin\Debug\net9.0\17_Events.deps.json
+D:\MS.NET_LAB\C#_demos\17_Events\bin\Debug\net9.0\17_Events.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\17_Events\bin\Debug\net9.0\17_Events.dll
+D:\MS.NET_LAB\C#_demos\17_Events\bin\Debug\net9.0\17_Events.pdb
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.sourcelink.json
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.dll
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\refint\17_Events.dll
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.pdb
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\17_Events.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\17_Events\obj\Debug\net9.0\ref\17_Events.dll
