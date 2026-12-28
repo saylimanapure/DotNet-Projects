@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\19_Collections\bin\Debug\net9.0\19_Collections.exe
+D:\MS.NET_LAB\C#_demos\19_Collections\bin\Debug\net9.0\19_Collections.deps.json
+D:\MS.NET_LAB\C#_demos\19_Collections\bin\Debug\net9.0\19_Collections.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\19_Collections\bin\Debug\net9.0\19_Collections.dll
+D:\MS.NET_LAB\C#_demos\19_Collections\bin\Debug\net9.0\19_Collections.pdb
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.sourcelink.json
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.dll
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\refint\19_Collections.dll
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.pdb
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\19_Collections.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\19_Collections\obj\Debug\net9.0\ref\19_Collections.dll
