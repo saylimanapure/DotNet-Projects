@@ -1,0 +1,15 @@
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\bin\Debug\net9.0\06_OOPS_DesignPattern.exe
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\bin\Debug\net9.0\06_OOPS_DesignPattern.deps.json
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\bin\Debug\net9.0\06_OOPS_DesignPattern.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\bin\Debug\net9.0\06_OOPS_DesignPattern.dll
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\bin\Debug\net9.0\06_OOPS_DesignPattern.pdb
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.sourcelink.json
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.dll
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\refint\06_OOPS_DesignPattern.dll
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.pdb
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\06_OOPS_DesignPattern.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\06_OOPS_DesignPattern\obj\Debug\net9.0\ref\06_OOPS_DesignPattern.dll
