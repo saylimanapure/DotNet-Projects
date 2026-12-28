@@ -1,4 +1,6 @@
-﻿namespace _19_Collections
+﻿using System.Collections;
+
+namespace _19_Collections
 {
     internal class Program
     {
@@ -34,14 +36,110 @@
             e.Id = 11;
             e.Name = "Sayli";
             e.Address1 = "Etapalli";
-            e.Empdetails();
+           // e.Empdetails();
 
             Books b = new Books();
             b.Book = "Immortals of Mehula";
             b.Author = "Amish";
-            b.Getdetails();
+            // b.Getdetails();
 
-            
+            #region ArrayList
+            //ArrayList arr = new ArrayList();
+            //arr.Add(10);
+            //arr.Add("Hello");
+            //arr.Add(20.5);
+            //arr.Add(true);
+            //arr.Add(e);
+            //arr.Add(b);
+
+            //for (int i = 0; i < arr.Count; i++)
+            //{
+            //    if (arr[i] is int)
+            //    {
+            //        //UNBOXING
+            //        int x = Convert.ToInt32(arr[i]);
+            //        Console.WriteLine(x);
+            //    }
+            //    if (arr[i] is string)
+            //    {
+            //        string s = Convert.ToString(arr[i]);
+            //        Console.WriteLine(s);
+            //    }
+            //    if (arr[i] is double)
+            //    {
+            //        //UNBOXING
+            //        double d = Convert.ToDouble(arr[i]);
+            //        Console.WriteLine(d);
+            //    }
+            //    if (arr[i] is bool)
+            //    {
+            //        //UNBOXING
+            //        bool b1 = Convert.ToBoolean(arr[i]);
+            //        Console.WriteLine(b1);
+            //    }
+            //    if (arr[i] is Emp)
+            //    {
+            //        Emp e1 = arr[i] as Emp;
+            //        e1.Empdetails();
+            //    }
+            //    if (arr[i] is Books)
+            //    {
+            //        Books b2 = arr[i] as Books;
+            //        b2.Getdetails();
+            //    }
+
+            //}
+
+            #endregion
+
+            #region Stack & Queue
+            //Stack st = new Stack();
+            //st.Push(10);
+            //st.Push(20);
+            //st.Push(30);
+            //st.Push(40); 
+             
+            //int length = st.Count;
+            //for (int i = 0; i < length; i++)
+            //{
+            //    Console.WriteLine(st.Pop());
+            //}
+            //Console.WriteLine("====================");
+            //Queue q = new Queue();
+            //q.Enqueue(10);
+            //q.Enqueue(20);
+            //q.Enqueue(30);
+
+            //int len = q.Count;
+            //for (int i = 0; i < len; i++)
+            //{
+            //    Console.WriteLine(q.Dequeue());
+            //}
+
+            #endregion
+
+            Hashtable ht = new Hashtable();
+            ht.Add(1, 10);
+            ht.Add(2, 20);
+            ht.Add(3, 30);
+            ht.Add(4, 40);
+            ht.Add(5, 50);
+            ht[4] = 55;
+
+            for(int i = 0; i < ht.Count; i++)
+            {
+                Console.WriteLine(ht[i]);
+            }
+            foreach(var key in ht.Keys)
+            {
+                Console.WriteLine($"Key is {key} and Value is {ht[key]}");
+            }
+
+            foreach(var value in ht.Values)
+            {
+                Console.WriteLine($"Value is {value}");
+            }
+
 
         }
     }
