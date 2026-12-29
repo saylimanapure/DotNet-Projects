@@ -1,0 +1,5 @@
+D:\MS.NET_LAB\C#_demos\23_BinarySerialization\obj\Debug\net10.0\23_BinarySerialization.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\23_BinarySerialization\obj\Debug\net10.0\23_BinarySerialization.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\23_BinarySerialization\obj\Debug\net10.0\23_BinarySerialization.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\23_BinarySerialization\obj\Debug\net10.0\23_BinarySerialization.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\23_BinarySerialization\obj\Debug\net10.0\23_BinarySerialization.sourcelink.json
