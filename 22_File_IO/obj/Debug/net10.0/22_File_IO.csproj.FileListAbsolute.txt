@@ -1,0 +1,17 @@
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.sourcelink.json
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.exe
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.deps.json
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.runtimeconfig.dev.json
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.dll
+D:\MS.NET_LAB\C#_demos\22_File_IO\bin\Debug\net10.0\22_File_IO.pdb
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.dll
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\refint\22_File_IO.dll
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.pdb
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\ref\22_File_IO.dll
+D:\MS.NET_LAB\C#_demos\22_File_IO\obj\Debug\net10.0\22_File_IO.csproj.Up2Date
