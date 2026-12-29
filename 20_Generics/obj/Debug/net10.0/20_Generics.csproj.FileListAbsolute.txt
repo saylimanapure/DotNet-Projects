@@ -1,0 +1,17 @@
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.exe
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.deps.json
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.runtimeconfig.dev.json
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.dll
+D:\MS.NET_LAB\C#_demos\20_Generics\bin\Debug\net10.0\20_Generics.pdb
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.sourcelink.json
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.dll
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\refint\20_Generics.dll
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.pdb
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Generics.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\ref\20_Generics.dll
+D:\MS.NET_LAB\C#_demos\20_Generics\obj\Debug\net10.0\20_Gener.0D6FD1D2.Up2Date
