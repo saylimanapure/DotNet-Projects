@@ -1,0 +1,16 @@
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.csproj.AssemblyReference.cache
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.sourcelink.json
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\bin\Debug\net10.0\28_Emp_Lib.deps.json
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\bin\Debug\net10.0\28_Emp_Lib.dll
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\bin\Debug\net10.0\28_Emp_Lib.pdb
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\bin\Debug\net10.0\27_CompanyAttr_Lib.dll
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\bin\Debug\net10.0\27_CompanyAttr_Lib.pdb
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.csproj.Up2Date
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.dll
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\refint\28_Emp_Lib.dll
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\28_Emp_Lib.pdb
+D:\MS.NET_LAB\C#_demos\28_Emp_Lib\obj\Debug\net10.0\ref\28_Emp_Lib.dll

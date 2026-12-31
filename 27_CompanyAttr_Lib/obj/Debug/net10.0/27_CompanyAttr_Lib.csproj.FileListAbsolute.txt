@@ -1,0 +1,13 @@
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\bin\Debug\net10.0\27_CompanyAttr_Lib.deps.json
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\bin\Debug\net10.0\27_CompanyAttr_Lib.dll
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\bin\Debug\net10.0\27_CompanyAttr_Lib.pdb
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.sourcelink.json
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.dll
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\refint\27_CompanyAttr_Lib.dll
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_CompanyAttr_Lib.pdb
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\ref\27_CompanyAttr_Lib.dll
+D:\MS.NET_LAB\C#_demos\27_CompanyAttr_Lib\obj\Debug\net10.0\27_Compa.3A4ABB2A.Up2Date
