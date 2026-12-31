@@ -1,0 +1,17 @@
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.exe
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.deps.json
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.runtimeconfig.json
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.runtimeconfig.dev.json
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.dll
+D:\MS.NET_LAB\C#_demos\26_Reflections\bin\Debug\net10.0\26_Reflections.pdb
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.GeneratedMSBuildEditorConfig.editorconfig
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.AssemblyInfoInputs.cache
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.AssemblyInfo.cs
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.csproj.CoreCompileInputs.cache
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.sourcelink.json
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.dll
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\refint\26_Reflections.dll
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.pdb
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Reflections.genruntimeconfig.cache
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\ref\26_Reflections.dll
+D:\MS.NET_LAB\C#_demos\26_Reflections\obj\Debug\net10.0\26_Refle.A70202B4.Up2Date
